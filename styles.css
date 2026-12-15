@@ -736,6 +736,19 @@ body {
   margin: 0;
 }
 
+/* Main Page: show Cover only; presentation slides appear on click */
+body:not(.presentation-mode) .together-section,
+body:not(.presentation-mode) .spotlights-wrapper,
+body:not(.presentation-mode) .closing-footer {
+  display: none;
+}
+
+body:not(.presentation-mode) .cover-section {
+  min-height: calc(100dvh - 145px);
+  display: flex;
+  align-items: center;
+}
+
 /* Presentation Mode (Keynote Slide Deck) */
 body.presentation-mode {
   overflow: hidden;

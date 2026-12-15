@@ -46,15 +46,12 @@
   }
 
   function exitPresentation() {
-    const activeSection = slides[currentSlide];
     isPresenting = false;
     document.body.classList.remove('presentation-mode');
     presenterBar.hidden = true;
     presentToggle.setAttribute('aria-pressed', 'false');
     slides.forEach((slide) => slide.classList.remove('is-active-slide'));
-    if (activeSection) {
-      activeSection.scrollIntoView({ behavior: 'auto', block: 'start' });
-    }
+    window.scrollTo({ top: 0, behavior: 'auto' });
   }
 
   presentToggle.addEventListener('click', () => {
@@ -85,11 +82,13 @@
 
   document.querySelectorAll('[data-slide-jump]').forEach((link) => {
     link.addEventListener('click', (event) => {
-      if (!isPresenting) return;
       event.preventDefault();
       const targetIndex = Number(link.getAttribute('data-slide-jump'));
-      if (!Number.isNaN(targetIndex)) {
+      if (Number.isNaN(targetIndex)) return;
+      if (isPresenting) {
         renderSlide(targetIndex);
+      } else {
+        enterPresentation(targetIndex);
       }
     });
   });
