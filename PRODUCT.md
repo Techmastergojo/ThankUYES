@@ -31,7 +31,7 @@ Used as a thank-you presentation (viewed on laptop/projector or shared via link 
 - Static HTML, CSS, and JS with no build step or backend.
 - Responsive across desktop/projector and mobile viewports.
 - Presentation-style thank-you experience: **no claps, no reaction counters, no social widgets**.
-- Staff roster (7 members):
+- Staff roster (8 members):
   1. **Irfan Waleed** (photo provided) — helped tirelessly with medical and other forms (and endured all the form-related trouble from students).
   2. **Sir Arshad** (no photo provided) — the most non-chalant and genuinely nice person.
   3. **Mam Farha** (photo provided) — Founder and General Secretary of SIE; an engaging, humorous presenter during PDI.
@@ -39,6 +39,7 @@ Used as a thank-you presentation (viewed on laptop/projector or shared via link 
   5. **Sir Haider** (no photo provided) — the tech guy and the one who keeps everyone in discipline.
   6. **Mam Vareesha** (no photo provided) — very kind and supportive, gets students along with activities.
   7. **Mam Rameen** (photo provided) — keeps everyone active and attentive through Cha Cha songs and activities.
+  8. **Mam Samina** (no photo provided) — behind-the-scenes worker, instruction caller, and very jolly person.
 - Staff without photos must be represented thoughtfully (e.g., typographic monogram/emblem or custom graphic) without fabricating or AI-generating fake portraits of real people.
 
 ## Brand Commitments

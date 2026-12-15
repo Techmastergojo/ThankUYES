@@ -294,12 +294,12 @@ body {
   color: var(--ink-muted);
 }
 
-/* 7 Gold-Bordered Oval Honor Roll */
+/* 8 Gold-Bordered Oval Honor Roll */
 .honor-ovals {
   margin-top: clamp(2rem, 3.5vw, 2.75rem);
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 1.15rem;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 0.95rem;
   align-items: start;
 }
 

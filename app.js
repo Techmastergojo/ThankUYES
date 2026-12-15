@@ -10,6 +10,7 @@
     'Sir Haider',
     'Mam Vareesha',
     'Mam Rameen',
+    'Mam Samina',
     'Closing'
   ];
 
