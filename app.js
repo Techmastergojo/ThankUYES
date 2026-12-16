@@ -4,13 +4,13 @@
     'Cover',
     'Together',
     'Irfan Waleed',
-    'Sir Arshad',
+    'Sir Ashraf',
     'Mam Farha',
     'Sir Husnain',
     'Sir Haider',
     'Mam Vareesha',
     'Mam Rameen',
-    'Mam Samina',
+    'Mam Amina',
     'Closing'
   ];
 
